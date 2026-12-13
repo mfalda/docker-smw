@@ -1,0 +1,32 @@
+/* Colours are forced: some skins style buttons with white text. bottom: 110px keeps the button
+   above the MediaWiki debug toolbar ($wgDebugToolbar). */
+#encdec-unlock {
+	position: fixed; right: 16px; bottom: 110px; z-index: 100000;
+	padding: 8px 14px; font-size: 14px; line-height: 1.3;
+	color: #202122 !important; background: #fff !important;
+	border: 1px solid #a2a9b1; border-radius: 4px; cursor: pointer;
+	box-shadow: 0 1px 4px rgba( 0, 0, 0, 0.25 );
+}
+#encdec-unlock.encdec-open { color: #14866d !important; border-color: #14866d; }
+#encdec-overlay {
+	position: fixed; top: 0; right: 0; bottom: 0; left: 0; z-index: 100001;
+	background: rgba( 0, 0, 0, 0.45 ); display: flex; align-items: center; justify-content: center;
+}
+#encdec-dialog {
+	background: #fff; color: #202122; padding: 20px; border-radius: 6px; min-width: 320px;
+	box-shadow: 0 4px 20px rgba( 0, 0, 0, 0.4 );
+}
+#encdec-dialog input { width: 100%; box-sizing: border-box; margin: 8px 0; padding: 6px; }
+#encdec-dialog .encdec-err { color: #d33; min-height: 1.3em; }
+#encdec-dialog button {
+	margin-right: 8px; padding: 5px 12px; color: #202122 !important; background: #f8f9fa !important;
+	border: 1px solid #a2a9b1; border-radius: 3px; cursor: pointer;
+}
+.encdec-field.encdec-locked { font-family: monospace; font-size: 80%; word-break: break-all; color: #72777d; }
+.encdec-readonly { background: #eaecf0 !important; }
+.encdec-search-form { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 0.5em 0; }
+.encdec-search-form input { min-width: 16em; padding: 4px 6px; }
+.encdec-search-form button { padding: 4px 12px; cursor: pointer; }
+.encdec-search-hint { color: #54595d; font-size: 90%; }
+.encdec-search-status { margin: 0.5em 0; font-weight: bold; }
+.encdec-undecryptable { color: #d33; }

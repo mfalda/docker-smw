@@ -1,0 +1,32 @@
+{
+	"@metadata": {
+		"authors": [
+			"M. Falda"
+		]
+	},
+	"encdec-desc": "Browser-side field encryption with client-encdec v3",
+	"encdec-unlock-button": "🔒 Unlock encrypted data",
+	"encdec-unlocked-button": "🔓 Data unlocked",
+	"encdec-dialog-title": "Unlock the encrypted data",
+	"encdec-dialog-placeholder": "Passphrase",
+	"encdec-dialog-ok": "Unlock",
+	"encdec-dialog-cancel": "Cancel",
+	"encdec-dialog-checking": "Checking…",
+	"encdec-dialog-wrong": "Wrong passphrase.",
+	"encdec-unlock-cancelled": "Unlock cancelled",
+	"encdec-readonly-title": "Unlock the encrypted data to edit this field",
+	"encdec-undecryptable": "[cannot be decrypted]",
+	"encdec-need-record": "Fill in \"$1\" before saving: it is used to encrypt the field.",
+	"encdec-save-cancelled": "Save cancelled: $1",
+	"encdec-save-refused": "The field \"$1\" must be encrypted (v3.…): save refused. Unlock the encrypted data and save from the form.",
+	"encdec-search-button": "Search",
+	"encdec-search-hint": "The server is searched with the first $1 characters, encrypted (upper and lower case are different); the rest is filtered in your browser after decryption.",
+	"encdec-search-too-short": "Type at least $1 characters.",
+	"encdec-search-searching": "Searching…",
+	"encdec-search-count": "Results: $1",
+	"encdec-search-none": "No results.",
+	"encdec-search-truncated": "Only the first results were read: refine the search.",
+	"encdec-search-col-page": "Page",
+	"encdec-search-error": "Search failed: $1",
+	"encdec-search-not-searchable": "No field is configured for search (Mode 1, prefLen greater than 0)."
+}

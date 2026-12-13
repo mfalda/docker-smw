@@ -1,0 +1,32 @@
+{
+	"@metadata": {
+		"authors": [
+			"M. Falda"
+		]
+	},
+	"encdec-desc": "Cifratura di campi nel browser con client-encdec v3",
+	"encdec-unlock-button": "🔒 Sblocca dati cifrati",
+	"encdec-unlocked-button": "🔓 Dati sbloccati",
+	"encdec-dialog-title": "Sblocca i dati cifrati",
+	"encdec-dialog-placeholder": "Passphrase",
+	"encdec-dialog-ok": "Sblocca",
+	"encdec-dialog-cancel": "Annulla",
+	"encdec-dialog-checking": "Verifica in corso…",
+	"encdec-dialog-wrong": "Passphrase errata.",
+	"encdec-unlock-cancelled": "Sblocco annullato",
+	"encdec-readonly-title": "Sblocca i dati cifrati per modificare questo campo",
+	"encdec-undecryptable": "[non decifrabile]",
+	"encdec-need-record": "Inserire «$1» prima di salvare: serve per cifrare il campo.",
+	"encdec-save-cancelled": "Salvataggio annullato: $1",
+	"encdec-save-refused": "Il campo «$1» deve essere cifrato (v3.…): salvataggio rifiutato. Sblocca i dati cifrati e salva dalla maschera.",
+	"encdec-search-button": "Cerca",
+	"encdec-search-hint": "Il server cerca con i primi $1 caratteri, cifrati (maiuscole e minuscole sono diverse); il resto viene filtrato nel browser dopo la decifratura.",
+	"encdec-search-too-short": "Scrivi almeno $1 caratteri.",
+	"encdec-search-searching": "Ricerca in corso…",
+	"encdec-search-count": "Risultati: $1",
+	"encdec-search-none": "Nessun risultato.",
+	"encdec-search-truncated": "Letti solo i primi risultati: restringi la ricerca.",
+	"encdec-search-col-page": "Pagina",
+	"encdec-search-error": "Ricerca non riuscita: $1",
+	"encdec-search-not-searchable": "Nessun campo configurato per la ricerca (Mode 1, prefLen maggiore di 0)."
+}

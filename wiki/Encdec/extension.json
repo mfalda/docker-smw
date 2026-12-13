@@ -1,0 +1,86 @@
+{
+	"name": "Encdec",
+	"version": "0.1.0",
+	"author": "M. Falda",
+	"url": "https://github.com/mfalda/client-encdec",
+	"descriptionmsg": "encdec-desc",
+	"license-name": "Apache-2.0",
+	"type": "other",
+	"requires": {
+		"MediaWiki": ">= 1.42.0"
+	},
+	"AutoloadNamespaces": {
+		"MediaWiki\\Extension\\Encdec\\": "includes/"
+	},
+	"HookHandlers": {
+		"main": {
+			"class": "MediaWiki\\Extension\\Encdec\\Hooks",
+			"services": [
+				"ConnectionProvider",
+				"MainConfig"
+			]
+		}
+	},
+	"Hooks": {
+		"MakeGlobalVariablesScript": "main",
+		"BeforePageDisplay": "main",
+		"EditFilterMergedContent": "main"
+	},
+	"ResourceModules": {
+		"ext.encdec": {
+			"localBasePath": "resources",
+			"remoteExtPath": "Encdec/resources",
+			"scripts": [
+				"ext.encdec.js"
+			],
+			"styles": [
+				"ext.encdec.css"
+			],
+			"dependencies": [
+				"jquery",
+				"mediawiki.api"
+			],
+			"messages": [
+				"encdec-unlock-button",
+				"encdec-unlocked-button",
+				"encdec-dialog-title",
+				"encdec-dialog-placeholder",
+				"encdec-dialog-ok",
+				"encdec-dialog-cancel",
+				"encdec-dialog-checking",
+				"encdec-dialog-wrong",
+				"encdec-unlock-cancelled",
+				"encdec-readonly-title",
+				"encdec-undecryptable",
+				"encdec-need-record",
+				"encdec-save-cancelled",
+				"encdec-search-button",
+				"encdec-search-hint",
+				"encdec-search-too-short",
+				"encdec-search-searching",
+				"encdec-search-count",
+				"encdec-search-none",
+				"encdec-search-truncated",
+				"encdec-search-col-page",
+				"encdec-search-error",
+				"encdec-search-not-searchable"
+			]
+		}
+	},
+	"config": {
+		"EncdecMasterFile": {
+			"value": "/etc/mediawiki/encdec.master",
+			"description": "File holding the hex master secret (application server only, readable by the web server)."
+		},
+		"EncdecFields": {
+			"value": [],
+			"description": "Encrypted fields: list of { template, field, recordField, prefLen }."
+		}
+	},
+	"MessagesDirs": {
+		"Encdec": [
+			"i18n"
+		]
+	},
+	"manifest_version": 2
+}
