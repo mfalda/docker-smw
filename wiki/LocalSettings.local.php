@@ -1,3 +1,7 @@
+<?php
+
+$wgUseParsoidParser = false;
+
 ## The URL paths to the logo.  Make sure you change this from the default,
 ## or else you'll overwrite your logo when you upgrade!
 $wgLogos = [ '1x' => "$wgResourceBasePath/resources/assets/virus_135x135.png" ];
@@ -60,7 +64,6 @@ $wgWhitelistRead = [ "Main Page", "MediaWiki:Common.css", "MediaWiki:Common.js" 
 # to LocalSettings.php. Check specific extension documentation for more details.
 # The following extensions were automatically enabled:
 wfLoadExtension( 'CategoryTree' );
-wfLoadExtension( 'Interwiki' );
 
 wfLoadExtension( 'Maps' );
 $GLOBALS['egMapsLeafletAvailableLayers'][]['DBNS_Virus'] = true;
@@ -81,12 +84,12 @@ wfLoadExtension( 'AdminLinks' );
 wfLoadExtension( 'DisplayTitle' );
 wfLoadExtension( 'MagicNoCache' );
 wfLoadExtension( 'PageForms' );
-wfLoadExtension( 'Tabber' );
+wfLoadExtension( 'TabberNeue' );
 wfLoadExtension( 'Variables' );
 wfLoadExtension( 'Widgets' );
 
-enableSemantics( 'localhost' );
 
+wfLoadExtension( 'SemanticMediaWiki' );
 wfLoadExtension( 'SemanticACL' );
 wfLoadExtension( 'SemanticDependencyUpdater' );
 wfLoadExtension( 'SemanticRating' );
@@ -94,8 +97,8 @@ wfLoadExtension( 'SemanticResultFormats' );
 #$GLOBALS['srfgFormats'][] = 'dataframe';
 #$GLOBALS['srfgFormats'][] = 'prolog';
 
-include_once "$IP/extensions/SemanticDrilldown/SemanticDrilldown.php";
-$sdgHideCategoriesByDefault = true;
+#include_once "$IP/extensions/SemanticDrilldown/SemanticDrilldown.php";
+#$sdgHideCategoriesByDefault = true;
 
 wfLoadExtension( 'PropChainsHelper' );
 $pchCatLevels = [
@@ -159,9 +162,12 @@ $pchDomains = [
     "Gender_of_patient" => ["M", "F"]
 ];
 
-ini_set('display_errors', 0);
-//$wgDebugToolbar = true;
-//$wgShowExceptionDetails = true;
+$wgShowExceptionDetails = true;
+$wgShowDBErrorBacktrace = true;
+ini_set( 'display_errors', 1 );
+error_reporting( E_ALL );
+$wgDebugToolbar = true;
+$wgShowExceptionDetails = true;
 //$wgParserCacheType = CACHE_NONE;
 //$wgCachePages = false;
 

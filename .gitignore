@@ -1,2 +1,3 @@
 shiny/shiny-server/credentials.R
 *.sql
+wiki/LocalSettings.php

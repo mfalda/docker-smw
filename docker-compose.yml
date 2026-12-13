@@ -2,7 +2,6 @@
 #
 # Access via "http://localhost:8080"
 #   (or "http://$(docker-machine ip):8080" if using docker-machine)
-version: '3'
 services:
   smw:
     build: ./wiki
@@ -17,9 +16,12 @@ services:
       - ./wiki/images:/var/www/html/images
       # After initial setup, download LocalSettings.php into the wiki sub-directory
       # and uncomment the following line and restart
-      #- ./wiki/LocalSettings.php:/var/www/html/LocalSettings.php
+      - ./wiki/LocalSettings.php:/var/www/html/LocalSettings.php
+      - ./wiki/LocalSettings.local.php:/var/www/html/LocalSettings.local.php
   database:
     image: mariadb
+    ports:
+      - "127.0.0.1:3307:3306"
     restart: always
     environment:
       # @see https://phabricator.wikimedia.org/source/mediawiki/browse/master/includes/DefaultSettings.php
