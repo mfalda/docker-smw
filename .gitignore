@@ -1,3 +1,5 @@
 shiny/shiny-server/credentials.R
 *.sql
+secrets/
 wiki/LocalSettings.php
+wiki/encdec/

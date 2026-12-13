@@ -18,6 +18,8 @@ services:
       # and uncomment the following line and restart
       - ./wiki/LocalSettings.php:/var/www/html/LocalSettings.php
       - ./wiki/LocalSettings.local.php:/var/www/html/LocalSettings.local.php
+      - ./wiki/Encdec:/var/www/html/extensions/Encdec:ro
+      - ./secrets/encdec.master:/etc/mediawiki/encdec.master:ro
   database:
     image: mariadb
     ports:

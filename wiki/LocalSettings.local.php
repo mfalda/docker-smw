@@ -88,7 +88,10 @@ wfLoadExtension( 'TabberNeue' );
 wfLoadExtension( 'Variables' );
 wfLoadExtension( 'Widgets' );
 
-
+wfLoadExtension( 'Encdec' );
+$wgEncdecFields = [
+    [ 'template' => 'Patient', 'field' => 'Household id', 'recordField' => 'Uid', 'prefLen' => 3 ],
+];
 wfLoadExtension( 'SemanticMediaWiki' );
 wfLoadExtension( 'SemanticACL' );
 wfLoadExtension( 'SemanticDependencyUpdater' );
